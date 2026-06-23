@@ -24,8 +24,15 @@ import { MatToolbarModule } from '@angular/material/toolbar';
     MatIconModule,
     MatToolbarModule
   ],
-  templateUrl: './ideas.component.html',
-  styleUrls: ['./ideas.component.css']
+ @Component({
+  selector: 'app-ideas',
+  standalone: true,
+  imports: [
+    // ... tus imports de material ...
+  ],
+  templateUrl: './ideas.html',       
+  styleUrls: ['./ideas.css']         
+})
 })
 export class IdeasComponent implements OnInit {
   // Arreglo local para renderizar tus tarjetas
