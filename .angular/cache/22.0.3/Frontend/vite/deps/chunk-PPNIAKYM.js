@@ -1,16 +1,16 @@
 import {
   withHttpTransferCache
-} from "./chunk-WJQIRYRN.js";
+} from "./chunk-DZL7KQY3.js";
 import {
   CommonModule,
   PLATFORM_BROWSER_ID
-} from "./chunk-YEY2D7ZZ.js";
+} from "./chunk-J4SK4WEV.js";
 import {
   DomAdapter,
   getDOM,
   parseCookieValue,
   setRootDomAdapter
-} from "./chunk-ZAO4JE6X.js";
+} from "./chunk-YL4IHGPB.js";
 import {
   APP_BOOTSTRAP_LISTENER,
   APP_ID,
@@ -78,9 +78,9 @@ import {
   ɵɵdefineNgModule,
   ɵɵdefineService,
   ɵɵinject
-} from "./chunk-KH7BB7EF.js";
+} from "./chunk-6S6R4VLZ.js";
 
-// node_modules/@angular/platform-browser/fesm2022/_dom_renderer-chunk.mjs
+// node_modules/.pnpm/@angular+platform-browser@22.0.2_@angular+common@22.0.2_@angular+core@22.0.2_@angular+compile_no4ktxh3pc55pmyqjgquupzzly/node_modules/@angular/platform-browser/fesm2022/_dom_renderer-chunk.mjs
 var EventManagerPlugin = class {
   _doc;
   constructor(_doc) {
@@ -781,7 +781,7 @@ var EmulatedEncapsulationDomRenderer2 = class extends NoneEncapsulationDomRender
   }
 };
 
-// node_modules/@angular/platform-browser/fesm2022/_browser-chunk.mjs
+// node_modules/.pnpm/@angular+platform-browser@22.0.2_@angular+common@22.0.2_@angular+core@22.0.2_@angular+compile_no4ktxh3pc55pmyqjgquupzzly/node_modules/@angular/platform-browser/fesm2022/_browser-chunk.mjs
 var BrowserDomAdapter = class _BrowserDomAdapter extends DomAdapter {
   supportsDOMEvents = true;
   static makeCurrent() {
@@ -1137,7 +1137,7 @@ var BrowserModule = class _BrowserModule {
   }], () => [], null);
 })();
 
-// node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs
+// node_modules/.pnpm/@angular+platform-browser@22.0.2_@angular+common@22.0.2_@angular+core@22.0.2_@angular+compile_no4ktxh3pc55pmyqjgquupzzly/node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs
 var Meta = class _Meta {
   _doc;
   _dom;
@@ -1557,4 +1557,4 @@ export {
   DomSanitizerImpl,
   VERSION
 };
-//# sourceMappingURL=chunk-HL6AGIPW.js.map
+//# sourceMappingURL=chunk-PPNIAKYM.js.map
