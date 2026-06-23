@@ -1,0 +1,57 @@
+<div class="auth-container">
+  <div class="brand-panel">
+    <div class="brand-logo">Biblioteca.</div>
+    <div class="brand-text">
+      <h1>Sistema Bibliotecario</h1>
+      <p>Comienza tu viaje con nosotros hoy.</p>
+    </div>
+  </div>
+
+  <div class="form-panel">
+    <div class="form-box">
+      <h2>Crear una cuenta</h2>
+      <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+
+        <div class="input-group">
+          <label>Nombre</label>
+          <input type="text" formControlName="nombre" placeholder="Gianni">
+        </div>
+
+        <div class="input-group">
+          <label>Apellido</label>
+          <input type="text" formControlName="apellido" placeholder="Melgar">
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" formControlName="email" placeholder="gianni@test.com">
+        </div>
+
+        <div class="input-group">
+          <label>Contraseña</label>
+          <input type="password" formControlName="password" placeholder="••••••••">
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label>Edad</label>
+            <input type="number" formControlName="edad" placeholder="21">
+          </div>
+          <div class="input-group">
+            <label>Teléfono</label>
+            <input type="text" formControlName="telefono" placeholder="98750000">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Número de Identidad</label>
+          <input type="text" formControlName="numeroIdentidad" placeholder="0501200600000">
+        </div>
+
+        <button type="submit" [disabled]="registerForm.invalid" class="btn-primary">Crear cuenta</button>
+
+        <p class="auth-switch">¿Ya tienes una cuenta? <a routerLink="/login">Inicia sesión</a></p>
+      </form>
+    </div>
+  </div>
+</div>
